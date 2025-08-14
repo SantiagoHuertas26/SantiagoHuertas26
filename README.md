@@ -1,16 +1,37 @@
-## Hi there 👋
+👋 Hi, I’m Santiago Huertas
+Welcome to my GitHub profile! I'm passionate about software development and always eager to learn new technologies.
 
-<!--
-**SantiagoHuertas26/SantiagoHuertas26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 About Me
+🧑‍💻 Username: @SantiagoHuertas26
+👀 Interests: Programming, problem-solving, and building cool projects
+🌱 Currently Learning:
+!C# Badge
+!JavaScript Badge
+!HTML Badge
+!CSS Badge
+!SQL Badge
 
-Here are some ideas to get you started:
+💡 Favorite Topics: Software engineering and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 How to Reach Me
+📧 Email: santihr1305@gmail.com
+
+🛠️ Technologies & Tools
+!C#
+!JavaScript
+!Python
+!HTML
+!Visual Studio Code
+!SQL
+
+🚀 Projects
+...
+
+📈 GitHub Stats
+<p align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SantiagoHuertas26&show_icons=true&hide_border=true&theme=radical" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantiagoHuertas26&layout=compact&hide_border=true&theme=radical" />
+</p>
+
+
+---
